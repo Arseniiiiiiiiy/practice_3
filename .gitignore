@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.bin
+*.json
+*.zip
+*.exe
+.venv/
+.vscode/
+.idea/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
